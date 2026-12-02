@@ -1,0 +1,18 @@
+[gd_resource type="Theme" format=3 uid="uid://cn42e64gjcfug"]
+
+[sub_resource type="Gradient" id="Gradient_qg686"]
+interpolation_mode = 2
+colors = PackedColorArray(0.07450981, 0.32941177, 0.22745098, 1, 0.36862746, 0.95686275, 0.7058824, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_v4em7"]
+gradient = SubResource("Gradient_qg686")
+width = 256
+fill_from = Vector2(1, 1)
+fill_to = Vector2(0, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qsnot"]
+texture = SubResource("GradientTexture2D_v4em7")
+modulate_color = Color(0.24840015, 0.24840018, 0.24840015, 1)
+
+[resource]
+PanelContainer/styles/panel = SubResource("StyleBoxTexture_qsnot")

@@ -1,0 +1,30 @@
+[gd_resource type="Theme" format=3 uid="uid://bc81r2gobso8a"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_trn2v"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_trn2v"]
+bg_color = Color(0.03529412, 0.15686275, 0.101960786, 0.6)
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fos0i"]
+bg_color = Color(0.03529412, 0.15686275, 0.101960786, 0.6)
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_03owx"]
+bg_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+corner_detail = 1
+expand_margin_left = 1.0
+expand_margin_right = 1.0
+
+[resource]
+Button/colors/font_color = Color(0.18431373, 0.5882353, 0.41960785, 1)
+Button/colors/font_focus_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+Button/colors/font_hover_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+Button/colors/font_hover_pressed_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+Button/colors/font_pressed_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+Button/constants/outline_size = 4
+Button/font_sizes/font_size = 16
+Button/styles/focus = SubResource("StyleBoxEmpty_trn2v")
+Button/styles/hover = SubResource("StyleBoxFlat_trn2v")
+Button/styles/normal = SubResource("StyleBoxFlat_fos0i")
+Button/styles/pressed = SubResource("StyleBoxFlat_03owx")

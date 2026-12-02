@@ -1,0 +1,39 @@
+[gd_resource type="Theme" format=3 uid="uid://bqu0yn2wog3i0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cm0pq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_03owx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pxo6q"]
+bg_color = Color(0.03529412, 0.15686275, 0.101960786, 0.6)
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bj4qe"]
+bg_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+corner_detail = 1
+expand_margin_left = 1.0
+expand_margin_right = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lgr22"]
+bg_color = Color(0.03529412, 0.15686275, 0.101960786, 0.6)
+corner_detail = 1
+expand_margin_left = 1.0
+expand_margin_right = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fos0i"]
+
+[resource]
+TabContainer/colors/font_hovered_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+TabContainer/colors/font_outline_color = Color(0, 0, 0, 1)
+TabContainer/colors/font_selected_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+TabContainer/colors/font_unselected_color = Color(0.18431373, 0.5882353, 0.41960785, 1)
+TabContainer/constants/outline_size = 4
+TabContainer/constants/side_margin = 1
+TabContainer/constants/tab_separation = 4
+TabContainer/font_sizes/font_size = 12
+TabContainer/styles/panel = SubResource("StyleBoxEmpty_cm0pq")
+TabContainer/styles/tab_focus = SubResource("StyleBoxEmpty_03owx")
+TabContainer/styles/tab_hovered = SubResource("StyleBoxFlat_pxo6q")
+TabContainer/styles/tab_selected = SubResource("StyleBoxFlat_bj4qe")
+TabContainer/styles/tab_unselected = SubResource("StyleBoxFlat_lgr22")
+TabContainer/styles/tabbar_background = SubResource("StyleBoxEmpty_fos0i")

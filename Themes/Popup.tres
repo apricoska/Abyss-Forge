@@ -1,0 +1,76 @@
+[gd_resource type="Theme" format=3 uid="uid://g538q4r6udco"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qg686"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v4em7"]
+content_margin_left = 8.0
+bg_color = Color(0.03876, 0.15594886, 0.09985284, 0.75000006)
+border_color = Color(0.8001019, 0.8001019, 0.8001019, 0)
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_02njx"]
+content_margin_left = 8.0
+bg_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+border_color = Color(0.8001019, 0.8001019, 0.8001019, 0)
+corner_detail = 1
+expand_margin_left = 1.0
+expand_margin_right = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t4e2l"]
+content_margin_left = 8.0
+bg_color = Color(0.03529412, 0.15686275, 0.101960786, 0.6)
+border_color = Color(0.8001019, 0.8001019, 0.8001019, 0)
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y7eq0"]
+content_margin_left = 8.0
+bg_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+border_width_top = 4
+border_color = Color(0.8001019, 0.8001019, 0.8001019, 0)
+corner_detail = 1
+expand_margin_left = 1.0
+expand_margin_right = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qg686"]
+bg_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+
+[sub_resource type="Gradient" id="Gradient_qg686"]
+interpolation_mode = 2
+colors = PackedColorArray(0.07450981, 0.32941177, 0.22745098, 1, 0.36862746, 0.95686275, 0.7058824, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_v4em7"]
+gradient = SubResource("Gradient_qg686")
+width = 256
+fill_from = Vector2(1, 1)
+fill_to = Vector2(0, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_02njx"]
+texture = SubResource("GradientTexture2D_v4em7")
+modulate_color = Color(0.24840015, 0.24840018, 0.24840015, 1)
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_t4e2l"]
+color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+grow_begin = -8.0
+grow_end = -8.0
+
+[resource]
+OptionButton/colors/font_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+OptionButton/colors/font_focus_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+OptionButton/colors/font_hover_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+OptionButton/colors/font_hover_pressed_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+OptionButton/colors/font_pressed_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+OptionButton/constants/modulate_arrow = 1
+OptionButton/constants/outline_size = 4
+OptionButton/styles/focus = SubResource("StyleBoxEmpty_qg686")
+OptionButton/styles/hover = SubResource("StyleBoxFlat_v4em7")
+OptionButton/styles/hover_pressed = SubResource("StyleBoxFlat_02njx")
+OptionButton/styles/normal = SubResource("StyleBoxFlat_t4e2l")
+OptionButton/styles/pressed = SubResource("StyleBoxFlat_y7eq0")
+PopupMenu/colors/font_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+PopupMenu/colors/font_hover_color = Color(1, 1, 1, 1)
+PopupMenu/colors/font_outline_color = Color(0, 0, 0, 1)
+PopupMenu/constants/outline_size = 4
+PopupMenu/font_sizes/font_size = 12
+PopupMenu/styles/hover = SubResource("StyleBoxFlat_qg686")
+PopupMenu/styles/panel = SubResource("StyleBoxTexture_02njx")
+PopupMenu/styles/separator = SubResource("StyleBoxLine_t4e2l")

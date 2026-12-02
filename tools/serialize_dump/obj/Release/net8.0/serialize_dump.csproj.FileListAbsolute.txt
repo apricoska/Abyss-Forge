@@ -1,0 +1,14 @@
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\bin\Release\net8.0\serialize_dump.exe
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\bin\Release\net8.0\serialize_dump.deps.json
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\bin\Release\net8.0\serialize_dump.runtimeconfig.json
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\bin\Release\net8.0\serialize_dump.dll
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\bin\Release\net8.0\serialize_dump.pdb
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\obj\Release\net8.0\serialize_dump.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\obj\Release\net8.0\serialize_dump.AssemblyInfoInputs.cache
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\obj\Release\net8.0\serialize_dump.AssemblyInfo.cs
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\obj\Release\net8.0\serialize_dump.csproj.CoreCompileInputs.cache
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\obj\Release\net8.0\serialize_dump.dll
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\obj\Release\net8.0\refint\serialize_dump.dll
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\obj\Release\net8.0\serialize_dump.pdb
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\obj\Release\net8.0\serialize_dump.genruntimeconfig.cache
+C:\Users\apricoska\Documents\Godot\barotrauma-item-editor\tools\serialize_dump\obj\Release\net8.0\ref\serialize_dump.dll

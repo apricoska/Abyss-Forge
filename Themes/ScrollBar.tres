@@ -1,0 +1,33 @@
+[gd_resource type="Theme" format=3 uid="uid://cr41gko811u4b"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r0du0"]
+bg_color = Color(0.14480624, 0.5498463, 0.38861522, 1)
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3dxm6"]
+bg_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_uu6xs"]
+color = Color(0.03529412, 0.15686275, 0.101960786, 0.6)
+grow_begin = -2.0
+grow_end = -2.0
+thickness = 6
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_r0du0"]
+color = Color(0.03529412, 0.15686275, 0.101960786, 0.6)
+grow_begin = -2.0
+grow_end = -2.0
+thickness = 6
+vertical = true
+
+[resource]
+HScrollBar/styles/grabber = SubResource("StyleBoxFlat_r0du0")
+HScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_3dxm6")
+HScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_r0du0")
+HScrollBar/styles/scroll = SubResource("StyleBoxLine_uu6xs")
+VScrollBar/constants/padding_left = 0
+VScrollBar/constants/padding_right = 0
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_r0du0")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_3dxm6")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_r0du0")
+VScrollBar/styles/scroll = SubResource("StyleBoxLine_r0du0")

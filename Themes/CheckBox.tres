@@ -1,0 +1,28 @@
+[gd_resource type="Theme" format=3 uid="uid://ck57o7wxtgb6y"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sd1pf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sd1pf"]
+content_margin_left = 4.0
+bg_color = Color(0.21568628, 0.6784314, 0.49019608, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ceqhg"]
+content_margin_left = 4.0
+bg_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+
+[resource]
+CheckBox/colors/checkbox_checked_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+CheckBox/colors/checkbox_unchecked_color = Color(0.039215688, 0.15686275, 0.09803922, 1)
+CheckBox/colors/font_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+CheckBox/colors/font_focus_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+CheckBox/colors/font_hover_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+CheckBox/colors/font_hover_pressed_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+CheckBox/colors/font_pressed_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+CheckBox/constants/align_to_largest_stylebox = 1
+CheckBox/constants/outline_size = 4
+CheckBox/font_sizes/font_size = 14
+CheckBox/styles/focus = SubResource("StyleBoxEmpty_sd1pf")
+CheckBox/styles/hover = SubResource("StyleBoxFlat_sd1pf")
+CheckBox/styles/hover_pressed = SubResource("StyleBoxFlat_sd1pf")
+CheckBox/styles/normal = SubResource("StyleBoxFlat_ceqhg")
+CheckBox/styles/pressed = SubResource("StyleBoxFlat_ceqhg")

@@ -1,0 +1,18 @@
+[gd_resource type="Theme" format=3 uid="uid://d0kwmfhhr6vlk"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_5wftx"]
+color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+grow_begin = -4.0
+grow_end = -4.0
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_scegg"]
+color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+grow_begin = -4.0
+grow_end = -4.0
+vertical = true
+
+[resource]
+HSeparator/constants/separation = 4
+HSeparator/styles/separator = SubResource("StyleBoxLine_5wftx")
+VSeparator/constants/separation = 4
+VSeparator/styles/separator = SubResource("StyleBoxLine_scegg")

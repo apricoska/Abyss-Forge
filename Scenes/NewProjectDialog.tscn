@@ -1,0 +1,175 @@
+[gd_scene format=3 uid="uid://cgeb12ddk0hx4"]
+
+[ext_resource type="Theme" uid="uid://c8id0bwdvl0qy" path="res://Themes/Window.tres" id="1_lny8v"]
+[ext_resource type="Script" uid="uid://vnqoyky7v3a6" path="res://Scripts/NewProjectDialog.gd" id="1_xcw36"]
+[ext_resource type="Theme" uid="uid://kfhr8844d6ic" path="res://Themes/Text.tres" id="4_6xj0h"]
+[ext_resource type="Theme" uid="uid://d0kwmfhhr6vlk" path="res://Themes/Separator.tres" id="5_siuqi"]
+[ext_resource type="Theme" uid="uid://cxrvig1jis0jb" path="res://Themes/LineEdit.tres" id="6_j7rio"]
+[ext_resource type="Theme" uid="uid://bc81r2gobso8a" path="res://Themes/ButtonB.tres" id="7_ug146"]
+[ext_resource type="Theme" uid="uid://g538q4r6udco" path="res://Themes/Popup.tres" id="8_y2ekr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c3w8m"]
+bg_color = Color(0, 0, 0, 1)
+
+[node name="NewProjectDialog" type="Window" unique_id=1271304891]
+oversampling_override = 1.0
+title = "Create New Project"
+position = Vector2i(0, 28)
+size = Vector2i(600, 450)
+wrap_controls = true
+theme = ExtResource("1_lny8v")
+script = ExtResource("1_xcw36")
+
+[node name="Panel" type="Panel" parent="." unique_id=382298482]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_c3w8m")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=5048104]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1730097253]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer" unique_id=416582947]
+layout_mode = 2
+theme = ExtResource("4_6xj0h")
+text = "Project Settings"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1994473012]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("5_siuqi")
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/VBoxContainer" unique_id=1175137239]
+layout_mode = 2
+columns = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=924397043]
+layout_mode = 2
+theme = ExtResource("4_6xj0h")
+text = "Project Location:"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=1848325827]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ProjectPathLine" type="LineEdit" parent="MarginContainer/VBoxContainer/GridContainer/HBoxContainer" unique_id=101770711]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("6_j7rio")
+
+[node name="BrowseProjectBtn" type="Button" parent="MarginContainer/VBoxContainer/GridContainer/HBoxContainer" unique_id=617616800]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("7_ug146")
+text = " ... "
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=1374014788]
+layout_mode = 2
+theme = ExtResource("4_6xj0h")
+text = "Game Folder:"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=1571801459]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="GameFolderLine" type="LineEdit" parent="MarginContainer/VBoxContainer/GridContainer/HBoxContainer2" unique_id=440360907]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("6_j7rio")
+
+[node name="BrowseGameBtn" type="Button" parent="MarginContainer/VBoxContainer/GridContainer/HBoxContainer2" unique_id=1012970773]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("7_ug146")
+text = " ... "
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=81846193]
+layout_mode = 2
+theme = ExtResource("4_6xj0h")
+text = "Mods Folder:"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=161470740]
+layout_mode = 2
+
+[node name="ModsFolderLine" type="LineEdit" parent="MarginContainer/VBoxContainer/GridContainer/HBoxContainer3" unique_id=261334061]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("6_j7rio")
+
+[node name="BrowseModsBtn" type="Button" parent="MarginContainer/VBoxContainer/GridContainer/HBoxContainer3" unique_id=1638696760]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("7_ug146")
+text = " ... "
+
+[node name="Label4" type="Label" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=243581198]
+layout_mode = 2
+theme = ExtResource("4_6xj0h")
+text = "Select Mod:"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=1037275056]
+layout_mode = 2
+
+[node name="ModSelectOption" type="OptionButton" parent="MarginContainer/VBoxContainer/GridContainer/HBoxContainer4" unique_id=258276476]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("8_y2ekr")
+
+[node name="NewModBtn" type="Button" parent="MarginContainer/VBoxContainer/GridContainer/HBoxContainer4" unique_id=1507122936]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("7_ug146")
+text = " New... "
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1832593074]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("5_siuqi")
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1418532812]
+layout_mode = 2
+theme = ExtResource("4_6xj0h")
+text = "Project Name:"
+
+[node name="ProjectNameLine" type="LineEdit" parent="MarginContainer/VBoxContainer" unique_id=1149233133]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("6_j7rio")
+
+[node name="spacer" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1864968453]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("5_siuqi")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=97952723]
+layout_mode = 2
+alignment = 1
+
+[node name="CreateBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=511742963]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("7_ug146")
+text = " Create "
+
+[node name="CancelBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1599201383]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("7_ug146")
+text = " Cancel "

@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://ssqh6mvi6d44"]
+
+[ext_resource type="Script" uid="uid://ccq3n0hu2axd8" path="res://Scripts/RecentProjectsDialog.gd" id="1_vd8xf"]
+[ext_resource type="Theme" uid="uid://c8id0bwdvl0qy" path="res://Themes/Window.tres" id="1_xgae0"]
+[ext_resource type="Theme" uid="uid://kfhr8844d6ic" path="res://Themes/Text.tres" id="4_xydn1"]
+[ext_resource type="Theme" uid="uid://d0kwmfhhr6vlk" path="res://Themes/Separator.tres" id="5_ta3br"]
+[ext_resource type="Theme" uid="uid://bc81r2gobso8a" path="res://Themes/ButtonB.tres" id="6_7v2fd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_108xu"]
+bg_color = Color(0, 0, 0, 1)
+
+[node name="RecentProjectsDialog" type="Window" unique_id=703299893]
+oversampling_override = 1.0
+title = "Recent Projects"
+position = Vector2i(0, 28)
+size = Vector2i(600, 450)
+wrap_controls = true
+theme = ExtResource("1_xgae0")
+script = ExtResource("1_vd8xf")
+
+[node name="Panel" type="Panel" parent="." unique_id=1700230885]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_108xu")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2013534600]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1743775584]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1861222863]
+layout_mode = 2
+theme = ExtResource("4_xydn1")
+text = "Recent Projects"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1473142219]
+layout_mode = 2
+theme = ExtResource("5_ta3br")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer" unique_id=215914491]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ProjectGrid" type="GridContainer" parent="MarginContainer/VBoxContainer/ScrollContainer" unique_id=2139987504]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 3
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=29827107]
+layout_mode = 2
+theme = ExtResource("5_ta3br")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1029627485]
+layout_mode = 2
+alignment = 1
+
+[node name="ClearAllBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=459070035]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("6_7v2fd")
+text = " Clear All "
+
+[node name="BrowseBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=911722749]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("6_7v2fd")
+text = " Browse... "
+
+[node name="CloseBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1777827575]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("6_7v2fd")
+text = " Close "

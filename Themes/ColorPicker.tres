@@ -1,0 +1,34 @@
+[gd_resource type="Theme" format=3 uid="uid://bjlpq5uxkymx5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lf1jg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lf1jg"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bw8k0"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.07846785, 0.33003333, 0.22658296, 0)
+corner_detail = 1
+
+[resource]
+ColorPickerButton/colors/font_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+ColorPickerButton/colors/font_focus_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+ColorPickerButton/colors/font_hover_color = Color(0.21484572, 0.67959213, 0.48896366, 1)
+ColorPickerButton/colors/font_hover_pressed_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+ColorPickerButton/colors/font_outline_color = Color(0, 0, 0, 1)
+ColorPickerButton/colors/font_pressed_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+ColorPickerButton/constants/outline_size = 4
+ColorPickerButton/font_sizes/font_size = 14
+ColorPickerButton/styles/focus = SubResource("StyleBoxEmpty_lf1jg")
+ColorPickerButton/styles/hover = SubResource("StyleBoxFlat_lf1jg")
+ColorPickerButton/styles/hover_pressed = SubResource("StyleBoxFlat_lf1jg")
+ColorPickerButton/styles/normal = SubResource("StyleBoxFlat_bw8k0")
+ColorPickerButton/styles/pressed = SubResource("StyleBoxFlat_bw8k0")

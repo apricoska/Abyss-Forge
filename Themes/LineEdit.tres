@@ -1,0 +1,100 @@
+[gd_resource type="Theme" format=3 uid="uid://cxrvig1jis0jb"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r0du0"]
+bg_color = Color(0.14480624, 0.5498463, 0.38861522, 1)
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3dxm6"]
+bg_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_uu6xs"]
+color = Color(0.03529412, 0.15686275, 0.101960786, 0.6)
+grow_begin = -2.0
+grow_end = -2.0
+thickness = 6
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7ornx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7ornx"]
+content_margin_left = 8.0
+content_margin_bottom = 1.0
+bg_color = Color(0.03529412, 0.15686275, 0.101960786, 0.6)
+border_width_top = 4
+border_color = Color(0.8001019, 0.8001019, 0.8001019, 0)
+corner_detail = 1
+expand_margin_top = 2.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b6vk8"]
+content_margin_left = 8.0
+content_margin_bottom = 1.0
+bg_color = Color(0.008490893, 0.062026344, 0.032113686, 0.6)
+border_width_top = 4
+border_color = Color(0.8001019, 0.8001019, 0.8001019, 0)
+corner_detail = 1
+expand_margin_top = 2.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b6vk8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wk11x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3uwnn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1qyyx"]
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_r0du0"]
+color = Color(0.03529412, 0.15686275, 0.101960786, 0.6)
+grow_begin = -2.0
+grow_end = -2.0
+thickness = 6
+vertical = true
+
+[resource]
+HScrollBar/styles/grabber = SubResource("StyleBoxFlat_r0du0")
+HScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_3dxm6")
+HScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_r0du0")
+HScrollBar/styles/scroll = SubResource("StyleBoxLine_uu6xs")
+LineEdit/colors/caret_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+LineEdit/colors/clear_button_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+LineEdit/colors/clear_button_color_pressed = Color(0.36862746, 0.95686275, 0.7058824, 1)
+LineEdit/colors/font_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+LineEdit/colors/font_outline_color = Color(0, 0, 0, 1)
+LineEdit/colors/font_placeholder_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+LineEdit/colors/font_selected_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+LineEdit/colors/font_uneditable_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+LineEdit/colors/selection_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+LineEdit/constants/caret_width = 2
+LineEdit/constants/outline_size = 4
+LineEdit/font_sizes/font_size = 14
+LineEdit/styles/focus = SubResource("StyleBoxEmpty_7ornx")
+LineEdit/styles/normal = SubResource("StyleBoxFlat_7ornx")
+LineEdit/styles/read_only = SubResource("StyleBoxFlat_b6vk8")
+SpinBox/colors/down_disabled_icon_modulate = Color(0.07450981, 0.32941177, 0.22745098, 1)
+SpinBox/colors/down_hover_icon_modulate = Color(0.36862746, 0.95686275, 0.7058824, 1)
+SpinBox/colors/down_icon_modulate = Color(0.26140612, 0.8212543, 0.5924045, 1)
+SpinBox/colors/down_pressed_icon_modulate = Color(0.36862746, 0.95686275, 0.7058824, 1)
+SpinBox/colors/up_disabled_icon_modulate = Color(0.07450981, 0.32941177, 0.22745098, 1)
+SpinBox/colors/up_hover_icon_modulate = Color(0.36862746, 0.95686275, 0.7058824, 1)
+SpinBox/colors/up_icon_modulate = Color(0.2627451, 0.81960785, 0.5921569, 1)
+SpinBox/colors/up_pressed_icon_modulate = Color(0.36862746, 0.95686275, 0.7058824, 1)
+SpinBox/styles/down_background_hovered = SubResource("StyleBoxEmpty_b6vk8")
+SpinBox/styles/down_background_pressed = SubResource("StyleBoxEmpty_wk11x")
+SpinBox/styles/up_background_hovered = SubResource("StyleBoxEmpty_3uwnn")
+SpinBox/styles/up_background_pressed = SubResource("StyleBoxEmpty_1qyyx")
+TextEdit/colors/caret_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+TextEdit/colors/font_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+TextEdit/colors/font_outline_color = Color(0, 0, 0, 1)
+TextEdit/colors/font_placeholder_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+TextEdit/colors/font_selected_color = Color(0.36862746, 0.95686275, 0.7058824, 1)
+TextEdit/colors/selection_color = Color(0.07450981, 0.32941177, 0.22745098, 1)
+TextEdit/constants/caret_width = 2
+TextEdit/constants/outline_size = 4
+TextEdit/font_sizes/font_size = 14
+TextEdit/styles/focus = SubResource("StyleBoxEmpty_7ornx")
+TextEdit/styles/normal = SubResource("StyleBoxFlat_7ornx")
+TextEdit/styles/read_only = SubResource("StyleBoxFlat_b6vk8")
+VScrollBar/constants/padding_left = 0
+VScrollBar/constants/padding_right = 0
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_r0du0")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_3dxm6")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_r0du0")
+VScrollBar/styles/scroll = SubResource("StyleBoxLine_r0du0")

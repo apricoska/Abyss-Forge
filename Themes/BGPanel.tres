@@ -1,0 +1,13 @@
+[gd_resource type="Theme" format=3 uid="uid://bi1awm4uns2ok"]
+
+[sub_resource type="Gradient" id="Gradient_xct2e"]
+colors = PackedColorArray(0.07450981, 0.32941177, 0.22745098, 1, 0.03876, 0.15594886, 0.09985284, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_7dvye"]
+gradient = SubResource("Gradient_xct2e")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_22i8m"]
+texture = SubResource("GradientTexture2D_7dvye")
+
+[resource]
+Panel/styles/panel = SubResource("StyleBoxTexture_22i8m")
