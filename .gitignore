@@ -1,0 +1,7 @@
+# Godot cache and editor data: rebuilt by Godot on open
+.godot/
+/android/
+
+# Builds
+/build/
+*.tmp
